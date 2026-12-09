@@ -2,6 +2,8 @@
 
 # 2026 电脑端 ChatGPT 充值教程：网页版开通 Plus / Pro 完整步骤
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 很多用户习惯在电脑上使用 ChatGPT，尤其是办公人员、程序员和内容创作者。
 
 相比手机，电脑端操作更加方便，查看商品信息、填写订单和保存付款记录也更加直观。
@@ -12,7 +14,7 @@
 
 **国内 ChatGPT 充值入口：**
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 ## 一、电脑端充值 ChatGPT 前需要准备什么？
 
@@ -36,7 +38,7 @@ https://chatgpt.com/
 
 在电脑浏览器地址栏输入：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 进入爱续费网站后，可以查看当前提供的 ChatGPT 相关商品。
 
@@ -185,7 +187,7 @@ https://chatgpt.com/
 
 可以了解国内第三方自助开通方案：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 具体商品及支付方式以网站实时页面为准。
 
@@ -203,7 +205,7 @@ https://chatgpt.com/
 
 **爱续费官方网站：**
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 进入网站后，查看当前 Plus、Pro 等相关商品，确认价格和开通说明，再按照页面提示完成下单。
 
@@ -235,7 +237,7 @@ https://chatgpt.com/
 
 如果你正在寻找国内 ChatGPT Plus、Pro 电脑端充值入口，可以直接访问：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 根据网站当前提供的商品和支付方式，选择适合自己的方案即可。
 
